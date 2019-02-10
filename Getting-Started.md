@@ -1,4 +1,4 @@
-First lets create our default HTTP Server address. Open "peridentConf.pcs" and lets get editing.
+First lets create our default HTTP Server address. Open "peridotConf.pcs" and lets get editing.
 
 # Editing web server information
 Below is the first line you will see in a fresh install of Peridot.
