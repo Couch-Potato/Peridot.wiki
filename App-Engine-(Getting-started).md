@@ -24,10 +24,10 @@ Once thats all done, I am gonna open our configuration file ("peridotConf.pcs")
 
 I am going to write the following code below the first initial line.
 ```CSharp
-peridot.createApplicationEndpoint("peridotApp","app");
+peridot.createApplicationEndpoint("app","app");
 ```
-whereas "peridotApp" is our directory that we will type in our browsers
-and "app" is the directory that we specified earlier. Once we are all done, run the peridot server application again, and goto the following url
+whereas the first "app" is our directory that we will type in our browsers
+and the second "app" is the directory that we specified earlier. Once we are all done, run the peridot server application again, and goto the following url **THESE MUST BE THE SAME FOR NOW (FIX COMING SOON)**
 
 ![](https://i.ibb.co/VJx3Vh8/Screenshot-204.png)
 
